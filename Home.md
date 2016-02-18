@@ -9,3 +9,5 @@ Every tab is automatically exported from the spreadsheet to QIF files, both asse
 
 You **do not need to indicate each time the columns containing data**, or the transactions to be exported: just label the columns the first time you use the template. Only new movements (those who have never been exported) will be exported to the QIF file.
 
+![](https://github.com/OneClickToQif/OneClickToQif/blob/master/docs/logo_with_link.gif)
+
