@@ -12,3 +12,31 @@ You **do not need to indicate each time the columns containing data**, or the tr
 
 
 
+
+## [How to get help](https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-get-help)
+
+## About the project
+
+### Why did you create this project? Why should I use it?
+
+### Alternatives to OneClickToQIF
+
+### How to join the project
+
+## Using the spreadsheet templates
+
+### Where do I start?
+
+### How to download bank account transactions and export them to QIF
+
+### What are the "auxiliary formulas" columns?
+
+### How can I re-export a set of transactions?
+
+## Adapting your own spreadsheet to export data
+
+### Simple vs. Split Transactions
+
+### How to adapt a spreadsheet with simple transactions
+
+### How to adapt a spreadsheet with split transactions
