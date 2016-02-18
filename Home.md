@@ -24,7 +24,7 @@ You **do not need to indicate each time the columns containing data**, or the tr
 
 ### [Alternatives to OneClickToQIF](https://github.com/OneClickToQif/OneClickToQif/wiki/Alternatives-to-OneClickToQIF)
 
-### How to join the project
+### [How to join the project](https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-join-the-project)
 
 # Using the spreadsheet templates
 
