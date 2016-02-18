@@ -1,3 +1,5 @@
+# Introduction
+
 **_OneClickToQIF_** is a project consisting of a series of spreadsheet templates and macros, which are used to export data (such as bank accounts, mortgage ...) to QIF format, used by programs such as GnuCash, Money and Quicken.
 
 With **_OneClickToQIF_** you can export, in just one click, **all the tabs in your spreadsheet**, both for simple and split transactions.
