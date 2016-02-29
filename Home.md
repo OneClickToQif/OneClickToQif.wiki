@@ -20,11 +20,10 @@ You **do not need to indicate each time the columns containing data**, or the tr
 [Why did you create this project? Why should I use it?]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/Why-did-you-create-this-project%3F-Why-should-I-use-it%3F)
 
-[Alternatives to OneClickToQIF]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/Alternatives-to-OneClickToQIF)
-
 [How to join the project]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-join-the-project)
+
+## [Alternatives to OneClickToQIF](https://github.com/OneClickToQif/OneClickToQif/wiki/Alternatives-to-OneClickToQIF)
 
 ## [Using the spreadsheet templates](https://github.com/OneClickToQif/OneClickToQif/wiki/Using-the-spreadsheet-templates)
 
