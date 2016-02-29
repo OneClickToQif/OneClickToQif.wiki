@@ -15,3 +15,11 @@ Also for accounts with split transactions, I find it much easier to enter data v
 On the other hand, I do not want to give up all the benefits of GnuCash, especially to manage on one site all accounts for assets, liabilities, income and expenses, and generate reports from them.
 
 With **_OneClickToQIF_** is very quick and easy to move data from spreadsheets to GnuCash or other bookkeeping application, using the former for insertion and some calculations, and the latter for all the functionality of a double-entry bookkeeping application.
+
+The last version of the documention is usually found in the English wiki at:
+[https://github.com/OneClickToQif/OneClickToQif/wiki](https://github.com/OneClickToQif/OneClickToQif/wiki)
+
+## Last version of the documentation
+
+The last version in PDF format is found at:
+[https://github.com/OneClickToQif/OneClickToQif/tree/master/docs/english](https://github.com/OneClickToQif/OneClickToQif/tree/master/docs/english)
