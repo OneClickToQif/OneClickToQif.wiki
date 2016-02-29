@@ -17,32 +17,26 @@ You **do not need to indicate each time the columns containing data**, or the tr
 
 ## [About the project](https://github.com/OneClickToQif/OneClickToQif/wiki/About-the-project)
 
-[Why did you create this project? Why should I use it?]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/Why-did-you-create-this-project%3F-Why-should-I-use-it%3F)
+### Why did you create this project? Why should I use it?
 
-[How to join the project]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-join-the-project)
+### How to join the project
 
 ## [Alternatives to OneClickToQIF](https://github.com/OneClickToQif/OneClickToQif/wiki/Alternatives-to-OneClickToQIF)
 
 ## [Using the spreadsheet templates](https://github.com/OneClickToQif/OneClickToQif/wiki/Using-the-spreadsheet-templates)
 
-[Where do I start?]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/Where-do-I-start%3F)
+### Where do I start?
 
-[How to download bank account transactions and export them to QIF]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-download-bank-account-transactions-and-export-them-to-QIF)
+### How to download bank account transactions and export them to QIF
 
-[What are the "auxiliary formulas" columns?]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/What-are-the-%22auxiliary-formulas%22-columns%3F)
+### What are the "auxiliary formulas" columns?
 
-[How can I re-export a set of transactions?]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/How-can-I-re-export-a-set-of-transactions%3F)
+### How can I re-export a set of transactions?
 
 ## [Adapting your own spreadsheet to export data](https://github.com/OneClickToQif/OneClickToQif/wiki/Adapting-your-own-spreadsheet-to-export-data)
 
 ### Simple vs. Split Transactions
 
-How to adapt a spreadsheet with simple transactions
+### How to adapt a spreadsheet with simple transactions
 
-How to adapt a spreadsheet with split transactions
+### How to adapt a spreadsheet with split transactions
