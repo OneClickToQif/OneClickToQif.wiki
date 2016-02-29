@@ -1,5 +1,3 @@
-## [Using the spreadsheet templates](https://github.com/OneClickToQif/OneClickToQif/wiki/Using-the-spreadsheet-templates)
-
 [Where do I start?]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/Where-do-I-start%3F)
 
