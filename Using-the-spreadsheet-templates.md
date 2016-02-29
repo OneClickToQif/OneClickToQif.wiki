@@ -31,3 +31,4 @@ If you need split transactions, follow these steps:
 
 ## How can I re-export a set of transactions?
 
+You just manually mark them with ’N’ in the“Exported” column.
