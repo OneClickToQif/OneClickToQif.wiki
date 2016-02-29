@@ -22,6 +22,9 @@ See details: <https://github.com/OneClickToQif/OneClickToQif/blob/master/LICENSE
 [Why did you create this project? Why should I use it?]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/About-the-project)
 
+[Last version of the documentation]
+(https://github.com/OneClickToQif/OneClickToQif/wiki/About-the-project)
+
 [How to join the project]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/About-the-project)
 
