@@ -41,11 +41,8 @@ You **do not need to indicate each time the columns containing data**, or the tr
 
 ## [Adapting your own spreadsheet to export data](https://github.com/OneClickToQif/OneClickToQif/wiki/Adapting-your-own-spreadsheet-to-export-data)
 
-[Simple vs. Split Transactions]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/Simple-vs.-Split-Transactions)
+### Simple vs. Split Transactions
 
-How to adapt a spreadsheet with simple transactions]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-adapt-a-spreadsheet-with-simple-transactions)
+How to adapt a spreadsheet with simple transactions
 
-[How to adapt a spreadsheet with split transactions]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-adapt-a-spreadsheet-with-split-transactions)
+How to adapt a spreadsheet with split transactions
