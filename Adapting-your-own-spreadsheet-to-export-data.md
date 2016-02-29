@@ -8,7 +8,8 @@ or:
 
 You only need to do this once; then you can export your data to QIF with just one click from your spreadsheet each time you insert new transactions.
 
-**Note**: You do not need any knowledge of macros to adapt your own spreadsheet. However, you need a minimum knowledge of Excel. If you need specific help adapting a spreadsheet, see the "How to get help" section. 
+**Note**: You do not need any knowledge of macros to adapt your own spreadsheet. However, you need a minimum knowledge of Excel. If you need specific help adapting a spreadsheet, refer to the 
+"[How to get help](https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-get-help)" section. 
 
 First, you must determine if what you have is a spreadsheet with single or split transactions. 
 
@@ -58,3 +59,37 @@ or:
 * Add a button to run the macro: At “Programmer” menu tab, “Insert” button, Form controls, click the button item to create a button in the spreadsheet. Then assign the “ExportAllToQIF” macro  to the new button.
 
 (*)The position of the labels row can not be changed for the simple transactions spreadsheet. If you need it, make a request at the address in the “How to get help” section.
+
+## How to adapt a spreadsheet with split transactions
+
+If you have a spreadsheet with split transactions:
+
+1. Insert a new row. It can be at any position (any row number) on the top of the data. 
+1. In this new row:
+    * Label the first cell (column #1) as “_**QIF**_”. 
+    * Label the cell over the date column in the former row as “_**Date**_”
+    * Label the cell of the export column as “Exported”. This column indicates which transactions have already been exported. 
+    * Label the cell over the column with comments as “_**Memo**_”
+    * Label the cell over the columnn with the amount going to the actual account as “_**Main**_”
+    * Label the cells over other columns for amounts going to other accounts, with the name of those accounts. If you want to invert the amount when exporting (from positive to negative and viceversa), append “_**(neg)**_” to the label.
+
+The next step is to import the macros:
+
+1. Download these files:
+    * Module_export_split_transactions.bas
+    * Module_util_split_transactions.bas
+    from the project at:
+    <https://github.com/OneClickToQif/OneClickToQif>
+2. Press “Alt+F11” to open Visual Basic editor. 
+3. Click right button on the VBAProject, and select “Import File”. 
+4. Import the two files above
+
+To begin to export you have two options:
+
+* Press “Alt+F8”, then select “ExportAllToQIF” macro
+
+or:
+
+* Add a button to run the macro: At “Programmer” menu tab, “Insert” button, Form controls, click the button item to create a button in the spreadsheet. Then assign the “ExportAllToQIF” macro  to the new button.
+
+**Note**: The payroll sample in this project is made from the point of view of accounting of an employee. The example in the GNUCash documentation is made from the point of view of a company accounts to pay salaries.
