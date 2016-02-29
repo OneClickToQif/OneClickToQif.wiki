@@ -1,1 +1,0 @@
-You just manually mark them with ’N’ in the“Exported” column.
