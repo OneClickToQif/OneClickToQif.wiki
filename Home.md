@@ -9,13 +9,13 @@ Every tab is automatically exported from the spreadsheet to QIF files, both asse
 
 You **do not need to indicate each time the columns containing data**, or the transactions to be exported: just label the columns the first time you use the template. Only new movements (those who have never been exported) will be exported to the QIF file.
 
-## https://github.com/OneClickToQif/OneClickToQif/wiki/License
-
-## [How to get help](https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-get-help)
+## [License](https://github.com/OneClickToQif/OneClickToQif/wiki/License)
 
 OneClickToQIF  is licensed GNU GPL v3: You can use the software free of charge study, share and modify.
 
 See details: <https://github.com/OneClickToQif/OneClickToQif/blob/master/LICENSE>
+
+## [How to get help](https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-get-help)
 
 ## [About the project](https://github.com/OneClickToQif/OneClickToQif/wiki/About-the-project)
 
