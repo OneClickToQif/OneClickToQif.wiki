@@ -12,12 +12,10 @@ Every tab is automatically exported from the spreadsheet to QIF files, both asse
 You **do not need to indicate each time the columns containing data**, or the transactions to be exported: just label the columns the first time you use the template. Only new movements (those who have never been exported) will be exported to the QIF file.
 
 
-## [How to get help]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-get-help)
+## [How to get help](https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-get-help)
 
 
-## [About the project]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/About-the-project)
+## [About the project](https://github.com/OneClickToQif/OneClickToQif/wiki/About-the-project)
 
 [Why did you create this project? Why should I use it?]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/Why-did-you-create-this-project%3F-Why-should-I-use-it%3F)
@@ -28,8 +26,7 @@ You **do not need to indicate each time the columns containing data**, or the tr
 [How to join the project]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/How-to-join-the-project)
 
-## [Using the spreadsheet templates]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/Using-the-spreadsheet-templates)
+## [Using the spreadsheet templates](https://github.com/OneClickToQif/OneClickToQif/wiki/Using-the-spreadsheet-templates)
 
 [Where do I start?]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/Where-do-I-start%3F)
@@ -43,8 +40,7 @@ You **do not need to indicate each time the columns containing data**, or the tr
 [How can I re-export a set of transactions?]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/How-can-I-re-export-a-set-of-transactions%3F)
 
-## [Adapting your own spreadsheet to export data]
-(https://github.com/OneClickToQif/OneClickToQif/wiki/Adapting-your-own-spreadsheet-to-export-data)
+## [Adapting your own spreadsheet to export data](https://github.com/OneClickToQif/OneClickToQif/wiki/Adapting-your-own-spreadsheet-to-export-data)
 
 [Simple vs. Split Transactions]
 (https://github.com/OneClickToQif/OneClickToQif/wiki/Simple-vs.-Split-Transactions)
