@@ -29,7 +29,8 @@ The last version in PDF format is found at:
 The intention is **OneClickToQIF**  to be a collaborative project where any person may contribute in the different ways:
 
 * **Comments / Suggestions**, through:
-    + Email: oneclicktoqif@gmail.com
+    + Email list: [https://groups.google.com/forum/#!forum/oneclicktoqif](https://groups.google.com/forum/#!forum/oneclicktoqif)
+    + Email: [oneclicktoqif@gmail.com](mailto:oneclicktoqif@gmail.com)
     + URL: https://github.com/OneClickToQif/OneClickToQif/issues
 
     You can make comments that you think appropriate (please be positive) both on templates, macros, documentation, etc. This will help me to know how to improve the project.
